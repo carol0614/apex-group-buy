@@ -177,7 +177,7 @@ git push
 - 在 `index.html` 用 `<img src="assets/檔名.jpg">` 插入
 
 ### 調整倒數計時目標日期
-- 搜尋 `countdownTarget` → 改日期字串（格式：`'2026-06-16T00:00:00'`）
+- 搜尋 `countdownTarget` → 改日期字串（格式：`'2026-12-20T00:00:00'`）
 
 ### 關閉表單（團購結束後）
 - 搜尋 `APPS_SCRIPT_URL` → 把值改為空字串 `''`
