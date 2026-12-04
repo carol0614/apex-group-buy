@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Carol 專屬團購｜APEX 極靜音電子鎖</title>
-<meta name="description" content="好感 GLN 獨家團購：APEX AP100 / AP50 極靜音電子鎖。原廠保固 3 年、含安裝、雙電池系統、台灣團隊設計。團購期 6/16-6/30，限量 100 組。" />
+<meta name="description" content="好感 GLN 獨家團購：APEX AP100 / AP50 極靜音電子鎖。原廠保固 3 年、含安裝、雙電池系統、台灣團隊設計。團購期 2026/12/20–12/30（聖誕跨年檔期），限量 100 組。" />
 <meta property="og:title" content="Carol 專屬團購｜APEX 極靜音電子鎖" />
 <meta property="og:description" content="原價 $45,000 → 團購價 $33,500，省 $11,500。經銷商沒有的價格，好感獨家開團。" />
 <meta property="og:type" content="website" />
@@ -414,7 +414,7 @@
     <p class="subtitle">原廠保固 3 年・含安裝・雙電池系統・台灣團隊設計</p>
     <p class="hero-headline">市面最優惠 <span class="copper">好感獨家團</span></p>
     <div class="hero-meta">
-      <div><div class="label">團購期</div><div class="value">2026 · 6/16 – 6/30</div></div>
+      <div><div class="label">團購期</div><div class="value">2026/12/20–12/30（聖誕跨年檔期）</div></div>
       <div><div class="label">限量</div><div class="value">前 100 組</div></div>
       <div><div class="label">優惠幅度</div><div><span class="value-big">最多省 $14,780</span><span class="value-sub">降價 $11,500 + 加贈 $3,280（以 AP100 計）</span></div></div>
     </div>
@@ -725,7 +725,7 @@
       <div class="persona-card">
         <div class="persona-num">05</div>
         <h4>預算 3-4 萬要全功能</h4>
-        <p>願意一次到位、3-5 年內不想再換、要旗艦規格不要被閹割——AP100 原價 4.5 萬，<strong>團購價 3.4 萬</strong>，同價位帶最齊全的功能組合。</p>
+        <p>願意一次到位、3-5 年內不想再換、要旗艦規格不要被閹割——AP100 原價 4.5 萬，<strong>團購價 NT$33,500</strong>，同價位帶最齊全的功能組合。</p>
         <div class="persona-fit">推薦：AP100（省 $11,500）</div>
       </div>
 
@@ -1048,7 +1048,7 @@
     <details class="faq-item">
       <summary>Q9・團購怎麼下單？多久會聯繫我？</summary>
       <div class="accordion-body">
-        本團 6/16-6/30 開團，限量前 100 組。
+        本團 2026/12/20–12/30（聖誕跨年檔期）開團，限量前 100 組。
         <ol>
           <li>填寫本頁<strong>下單表單</strong> + 上傳門扇照片</li>
           <li>1-2 個工作日內由 APEX 專員聯繫您</li>
@@ -1067,7 +1067,7 @@
     <div class="section-label">Order Form</div>
     <h2 class="section-title">填單優先領取・好感獨家優惠名額</h2>
     <div style="text-align:center;">
-      <span class="form-deadline">📅 團購期 6/16 – 6/30 ・ 限定前 100 組贈送鋰電池</span>
+      <span class="form-deadline">📅 團購期 2026/12/20–12/30<wbr><span style="white-space:nowrap">（聖誕跨年檔期）</span> ・ 限定前 100 組贈送鋰電池</span>
     </div>
     <p class="section-intro" style="margin-top:16px;"><strong style="color:var(--apex-copper-dark);">免費評估・評估通過安裝後再付款</strong>。填單後 1-2 個工作日內 APEX 專員撥電話協助評估丈量。</p>
 
@@ -1320,7 +1320,7 @@
 <!-- FOOTER -->
 <footer>
   <div class="signature">Good Living Notes × APEX</div>
-  <div>Carol 專屬團購・2026 · 6/16 – 6/30</div>
+  <div>Carol 專屬團購・2026/12/20–12/30（聖誕跨年檔期）</div>
   <div class="contact">
     <a href="https://line.me/R/ti/p/@apex100" target="_blank" rel="noopener">APEX @apex100</a> ·
     <a href="https://line.me/R/ti/p/@glninterior" target="_blank" rel="noopener">好感 @glninterior</a> ·
@@ -1334,16 +1334,16 @@
   // ============ Apps Script URL ============
   const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx2apG1Qa3y7-DhsC2e6GmwxDgNF--oUrYXSFyAwuNgXAwG2RviUtb85wpM3FXxqHwx/exec';
 
-  // ============ Countdown to 2026-06-16 ============
+  // ============ Countdown to 2026-12-20（聖誕跨年檔期）============
   (function() {
-    const target = new Date('2026-06-16T00:00:00+08:00').getTime();
-    const end = new Date('2026-06-30T23:59:59+08:00').getTime();
+    const target = new Date('2026-12-20T00:00:00+08:00').getTime();
+    const end = new Date('2026-12-30T23:59:59+08:00').getTime();
     const el = document.getElementById('countdown');
     function tick() {
       const now = Date.now();
       if (now < target) {
         const days = Math.ceil((target - now) / 86400000);
-        el.textContent = '⏰ 距離開團還有 ' + days + ' 天 · 6/16 開放下單';
+        el.innerHTML = '⏰ 距離開團還有 ' + days + ' 天 · <span style="white-space:nowrap">2026/12/20 開放下單</span>';
       } else if (now <= end) {
         const days = Math.ceil((end - now) / 86400000);
         el.textContent = '🔥 團購進行中 · 剩餘 ' + days + ' 天截止';
