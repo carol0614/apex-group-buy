@@ -133,7 +133,7 @@ function appendToSheet(data, folderUrl, photoLinks) {
 
   const lastRow = sheet.getLastRow();
   const orderNo = 'APEX-' + formatDate(new Date(), 'yyyyMMdd') + '-' + String(lastRow).padStart(3, '0');
-  const price = (data.model === 'AP100' || data.model === 'AP100-BLACK') ? 33500 : 26000;
+  const price = (data.model === 'AP100' || data.model === 'AP100-BLACK') ? 33000 : 25500;
 
   sheet.appendRow([
     orderNo,
